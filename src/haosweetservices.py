@@ -20,8 +20,7 @@ with open("AllCakes.json") as AllCakeFile:
 #### Set up backend API server ####
 ###################################
 origins = [
-    "http://localhost:4200",
-    "https://wolyeon.github.io/HaoSweetWebsite/"
+    "http://localhost:8000",
 ]
 # For whatever reason add_middleware does not work
 # as it should so we must do it this way when first
@@ -67,7 +66,7 @@ def get_others():
         raise HTTPException(status_code="500", detail="Could not find the information on the server")
     
 @app.get("/allcakes")
-def get_allcakes() -> list[CakeInformation]:
+def get_allcakes() -> list:
     if os.path.exists("products.json"):
         with open("products.json") as alldata:
             allinfo = json.load(alldata)

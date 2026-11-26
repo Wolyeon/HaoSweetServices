@@ -1,0 +1,11 @@
+server {
+    listen 80;
+    listen [::]:80;
+
+    server_name haosweets http://www.haosweets.duckdns.org;
+        
+    location / {
+        proxy_pass HTTP://127.0.01:8000;
+        include proxy_params;
+    }
+}
