@@ -30,6 +30,14 @@ See here for more information: https://fastapi.tiangolo.com/tutorial/
 
 Simply use `fastapi dev` to run the service.
 
+# Oracle Instance
+
+Connecting to the server will require SSH:
+
+' ssh -i "private key" ubuntu@publicIPAddress'
+
+If you do not have access to the oracle instance please talk to Jarrick so he can add you to the authorized key list.
+
 # TODO
 
 - Allow convertExcel.py to take file names through the command line for better flexibility
