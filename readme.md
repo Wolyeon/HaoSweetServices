@@ -30,6 +30,8 @@ See here for more information: https://fastapi.tiangolo.com/tutorial/
 
 Simply use `fastapi dev` to run the service.
 
+To run a production version use 'fastapi run ...'
+
 # Oracle Instance
 
 Connecting to the server will require SSH:
@@ -41,7 +43,6 @@ If you do not have access to the oracle instance please talk to Jarrick so he ca
 # TODO
 
 - Allow convertExcel.py to take file names through the command line for better flexibility
-- Find a way to upload the service onto oracle cloud as it's free hosting on single core servers.
-    https://www.oracle.com/ca-en/cloud/free/?intcmp=ohp052322ocift_ca-en
 - Rebrand will be inevitable as haosweet is no longer the name we want to use.
-- 
+- We will need a pyproject.toml file to ensure we're using the correct dependencies throughout
+- figure out how docker can read in the pyproject.toml file
