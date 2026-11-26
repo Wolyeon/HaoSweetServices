@@ -10,8 +10,14 @@ description = "Small python based backend services."
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = [
-    "fastAPI",
-    "pydantic",
-    "pandas",
-    "json",
+    "email_validator==2.2.0",
+    "fastapi==0.115.12",
+    "fastapi-cli==0.0.7",
+    "google-api-python-client==2.166.0",
+    "google-auth-oauthlib==1.2.1",
+    "httptools==0.6.4",
+    "httpx==0.28.1",
+    "Jinja2==3.1.6",
+    "openpyxl==3.1.5",
+    "pandas==2.2.3",
 ]
